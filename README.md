@@ -1,100 +1,72 @@
 # Marco Fabroni
 
-### Python Developer · Quantitative Research & Financial Software
+### Applied AI · Software · Automation
 
-I design and build software systems that combine **Python, financial data, quantitative research, automation, and risk-aware execution**.
+I build practical software with AI: site assistants that guide visitors to a real quote, custom Telegram bots, automations and data tools. My work is live and verifiable — start from **[marcofabroni.com](https://marcofabroni.com)**.
 
-My public work focuses on turning complex workflows into modular, testable software rather than building isolated prototypes.
+🇮🇹 [Versione italiana](https://marcofabroni.com) · 🇬🇧 [English version](https://marcofabroni.com/en/)
+
+---
+
+## Live proof of work
+
+### [marcofabroni.com](https://marcofabroni.com) — THE CORE
+My personal site opens with **THE CORE**: a single tap, a mechanical cube opening, a pixel nucleus inside, and the homepage dropping in. Built as a static site on Cloudflare, Italian and English, with case studies and real phone screenshots.
+
+### Lampo — AI assistant for the site
+A real AI assistant, not a scripted chatbot. It knows my services, replies in the visitor's language, never shows prices unprompted, and guides a request through to a **real quote email with PDF** to me and to the client. Runs on Cloudflare Workers AI and Resend.
+
+### Snake Neon + Telegram demo bot — [@MFDemo_bot](https://t.me/MFDemo_bot)
+A from-zero multi-sector Telegram bot (restaurant, shop, professional, creator, games, beauty, hotel/B&B): sector-shaped catalogues, guided bookings, simulated checkout, AI chat with memory, Mini App, owner dashboard. Inside it, **Snake Neon**, a game written from scratch — it also runs on the site with an anonymous leaderboard.
+
+### [STMAA](https://github.com/iFabbro/STMAA)
+My modular Python framework for systematic trading research: market data, features, strategies, portfolio weights, risk overlays, paper-trading with Alpaca. Alpha / experimental, honest about its limits — no demonstrated profitability, and it says so.
 
 ---
 
 ## What I build
 
-- **Quantitative & financial systems** — research workflows, backtesting, portfolio logic, risk controls, execution and monitoring
-- **AI-assisted tooling** — MCP-based tooling and AI-assisted workflows around financial data
-- **Data persistence & tooling** — SQLite-backed storage, MCP server/client tooling, reporting and integrations
-- **Automation & developer tooling** — reproducible workflows, CLI/TUI tools, reporting and operational tooling
-- **System architecture** — separation of research, strategy, risk, execution, state and monitoring concerns
+- **AI applied to real workflows** — site assistants, guided quotes, document/data extraction, AI inside existing processes with clear limits and tests on real cases
+- **Custom Telegram bots** — bookings, orders, lead qualification, Mini Apps, owner dashboards; payments simulated in demos, real only with proper fiscal framing
+- **Automation** — connecting spreadsheets, email, APIs and tools to remove repetitive work
+- **Software & data tools** — Python scripts, API integrations, dashboards, backtesting/analysis pipelines
+- **Sites & interfaces** — landing pages and mini-sites with custom interactions, verified on mobile, no banal templates
 
 ## Core skills
 
-What you can verify in my **public repositories**:
-
 | Area | Technologies / practices |
 |---|---|
-| Languages | **Python** |
-| Quant & Finance | Backtesting, walk-forward validation, risk gating, portfolio optimisation (PyPortfolioOpt), market data (yfinance, Alpaca) |
-| AI & Agents | MCP server/client tooling, reinforcement-learning environments (Gymnasium, Stable-Baselines3) |
-| Data | Pandas, NumPy, SciPy, SQLite |
-| Engineering | pytest test suites, GitHub Actions CI, modular architecture, configuration via environment variables |
+| Languages | **Python**, JavaScript, HTML/CSS, SQL, Bash |
+| AI | Prompt engineering, AI workflows, Workers AI, RAG-style retrieval, guided conversations |
+| Backend & APIs | FastAPI, Pydantic, REST APIs, Cloudflare Workers, Resend |
+| Data | pandas, NumPy, SQLite, backtesting, risk analysis |
+| Engineering | pytest, Docker, Git/GitHub, modular architecture, verified delivery |
 
 ---
 
-## Featured work
+## How I work
 
-### [TradingLab](https://github.com/iFabbro/TradingLab) · [![CI](https://github.com/iFabbro/TradingLab/actions/workflows/ci.yml/badge.svg)](https://github.com/iFabbro/TradingLab/actions/workflows/ci.yml)
+- One delimited project at a time, **written quote accepted before starting**: what you receive, in how long, at what price.
+- Verifiable delivery: you try it on your phone before anything goes online.
+- Honest judgment: if something is not feasible, or not worth it, I say so immediately.
+- No invented clients, results or reviews. The proof is the live work above.
 
-A controlled quantitative trading laboratory focused on the separation of **research, risk, execution and persistent system state**.
+## Currently
 
-**Focus:** Python · quantitative research · risk management · execution · testing · system design
-
-**Result worth reading:** a strategy with a +45.65% net out-of-sample return was rejected by the research protocol after comparison with buy-and-hold (+101.26% over the same days).
-
-**Status:** research and supervised-execution project (paper/dry-run), *not* a production trading system.
-
-**Read:** [Case study: a research pipeline that rejects its own strategies](https://github.com/iFabbro/TradingLab/blob/main/docs/CASE_STUDY.md)
-
-### [STMAA](https://github.com/iFabbro/STMAA) · [![CI](https://github.com/iFabbro/STMAA/actions/workflows/ci.yml/badge.svg)](https://github.com/iFabbro/STMAA/actions/workflows/ci.yml)
-
-A modular trading architecture combining **market data, feature engineering, strategies, portfolio weights, risk overlays, broker integration and monitoring**.
-
-**Focus:** Python · quantitative systems · strategy architecture · risk overlays · execution · backtesting
-
-**Status:** alpha / experimental, paper-trading by default.
-
-### [financial-micro-saas](https://github.com/iFabbro/financial-micro-saas) · [![CI](https://github.com/iFabbro/financial-micro-saas/actions/workflows/ci.yml/badge.svg)](https://github.com/iFabbro/financial-micro-saas/actions/workflows/ci.yml)
-
-A local financial software project exploring **financial data workflows, MCP-based tooling, reporting and reproducible application architecture**.
-
-**Focus:** Python · MCP · financial data · APIs · automation · testing
-
----
-
-## Engineering approach
-
-I prefer systems that are:
-
-- modular rather than monolithic;
-- explicit about boundaries between components;
-- reproducible and testable;
-- conservative around credentials, state and execution;
-- documented well enough that another developer can understand the architecture quickly.
-
-For financial and automated systems, I treat **risk controls and failure modes as first-class engineering concerns**, not as features added after the core logic.
-
----
-
-## Currently focusing on
-
-- Strengthening quantitative execution architectures
-- Building practical tooling around financial workflows
-- Improving testing, linting and CI across my projects
-- Turning selected research projects into clean, reproducible portfolio case studies
-
----
-
-## Selected technologies
-
-`Python` `Pandas` `NumPy` `SciPy` `SQLite` `pytest` `GitHub Actions` `MCP` `yfinance` `Alpaca API` `Gymnasium`
+- Building and refining marcofabroni.com, its Lampo assistant and the Telegram demo bot as proof of work
+- Open to **junior remote roles** in applied AI, software engineering and automation (data as a secondary area) — remote, anywhere
+- Available for single, delimited client projects
 
 ---
 
 ## Contact
 
-Based in Milan, Italy · Italian (native), English (technical reading and writing)
+- 🌐 [marcofabroni.com](https://marcofabroni.com)
+- ✉️ fabronimarco@gmail.com
+- 💼 [LinkedIn](https://www.linkedin.com/in/marco-fabroni436b2440b)
+- 📸 Instagram [@ifabbr0](https://www.instagram.com/ifabbr0)
+- 🤖 Telegram demo [@MFDemo_bot](https://t.me/MFDemo_bot)
 
-Open to **remote** software / quantitative-development roles. Reach me on [LinkedIn](https://www.linkedin.com/in/marco-fabroni-436b2440b) or GitHub: [@iFabbro](https://github.com/iFabbro)
+Italian (native) · English (intermediate)
 
----
-
-<sub>This profile highlights selected engineering work. Individual repositories contain the implementation details, limitations, tests and documentation for each project.</sub>
+<sub>Former professional volleyball setter, 25 years in Serie A1/A2/A3. I bring the same thing to software: read the game, set up the play, make the team score.</sub>
